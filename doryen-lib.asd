@@ -5,10 +5,12 @@
 
 (in-package #:tcod-system)
 
-(defsystem tcod
+(defsystem doryen-lib
     :description "Common Lisp bindings for libtcod, a truecolour
 terminal-emulation library written in C."
     :author "Paul Sexton <eeeickythump@gmail.com>"
     :components
-    ((:file "tcod") (:file "tcod-colours"))
+    ((:file "tcod")
+     (:file "console")
+     (:file "tcod-colours"))
     :depends-on ("cffi" "cffi-libffi" "defstar"))
