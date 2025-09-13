@@ -22,7 +22,8 @@ terminal-emulation library written in C."
    (:file "input")
    (:file "unicode")
    (:file "color")
-   (:file "tcod-colours"))
+   (:file "tcod-colours")
+   (:file "dormouse"))
     :depends-on ("cffi" "cffi-libffi" "defstar"
                         "iterate" "alexandria"
                         "cl-ppcre"))
